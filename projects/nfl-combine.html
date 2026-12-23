@@ -1,0 +1,110 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>NFL Combine & Draft Analysis | Griffin Hoch</title><style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.7 system-ui,-apple-system,sans-serif;color:#334155;background:#fff}a{color:#24577e}header{border-bottom:1px solid #e2e8f0;padding:18px 0}nav,main,.wrap{max-width:1080px;margin:auto;padding:0 24px}nav{display:flex;justify-content:space-between;align-items:center}nav a{text-decoration:none;font-weight:650}.logo{font-size:26px;color:#0c294b}section{padding:48px 0}h1,h2,h3{color:#0c294b;line-height:1.2}h1{font-size:clamp(32px,5vw,54px);letter-spacing:-.045em;margin:16px 0}h2{font-size:30px;letter-spacing:-.025em}.eyebrow{font-size:12px;letter-spacing:.16em;font-weight:750;color:#24577e;text-transform:uppercase}.hero{background:#f4f6f9;padding:64px 0}.lead{font-size:19px;max-width:780px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}.stat{border:1px solid #dce3eb;border-radius:10px;background:white;padding:20px}.stat strong{display:block;font-size:32px;color:#0c294b}.tags{display:flex;flex-wrap:wrap;gap:8px}.tags span{background:#eaf0f6;color:#24577e;padding:5px 10px;border-radius:4px;font-size:13px;font-weight:600}figure{margin:24px 0}figure img{width:100%;height:auto;border:1px solid #dce3eb;border-radius:8px}figcaption{font-size:14px;color:#64748b;margin-top:8px}.finding{border-left:4px solid #24577e;padding:8px 22px;background:#f4f6f9}.button{display:inline-block;background:#0c294b;color:white;text-decoration:none;padding:12px 20px;border-radius:6px}footer{background:#0c294b;color:white;text-align:center;padding:25px}section+section{border-top:1px solid #e2e8f0}@media(max-width:600px){.stats{grid-template-columns:1fr}.hero{padding:36px 0}section{padding:30px 0}}
+</style></head><body><header><nav><a class="logo" href="../index.html">GH.</a><a href="../index.html#projects">← Back to projects</a></nav></header><div class="hero"><div class="wrap"><div class="eyebrow">Sports analytics / Data visualization</div><h1>Beyond the 40-Yard Dash</h1><p class="lead">How much does speed really matter in the NFL Draft?</p><p>Griffin Hoch · University of Maryland · December 2026</p><div class="tags"><span>Tableau</span><span>Statistical Analysis</span><span>Data Storytelling</span></div><div class="stats"><div class="stat"><strong>7,687</strong>Player records</div><div class="stat"><strong>23</strong>Years (2000–2022)</div><div class="stat"><strong>25</strong>Variables</div></div></div></div><main><section><div class="eyebrow">01 / Research question</div><h2>Does speed translate into an earlier draft pick?</h2><p>I wanted to understand how 40-yard dash performance relates to NFL draft outcomes and whether that relationship varies by player position. The goal was to make historical combine data accessible to football fans and sports analytics audiences.</p></section><section><div class="eyebrow">02 / Dataset & methodology</div><h2>Exploring the data</h2><p>I analyzed NFL Combine and Draft records from 2000 to 2022, examining annual record counts, draft-round distributions and recorded sprint times. I used Tableau to compare average times by round and position and to explore the relationship between sprint time and overall draft pick using a scatterplot and linear trend line.</p><figure><a href="../assets/images/nfl-overview.png"><img src="../assets/images/nfl-overview.png" alt="Tableau dashboard showing annual records, draft round counts and sprint time distribution"></a><figcaption>Original Tableau overview dashboard. Click to open the image.</figcaption></figure></section><section><div class="eyebrow">03 / Findings</div><h2>Speed matters, but it doesn't tell the whole story.</h2><div class="stats"><div class="stat"><strong>4.44s</strong>Round 1 WR average</div><div class="stat"><strong>4.51s</strong>Round 7 WR average</div><div class="stat"><strong>5.2%</strong>WR draft-pick variation explained by sprint time</div></div><figure><a href="../assets/images/nfl-analysis.png"><img src="../assets/images/nfl-analysis.png" alt="Tableau analysis with scatterplot, draft round averages and position comparisons"></a><figcaption>Original Tableau analysis dashboard, showing the wide receiver filter in the scatterplot and round averages.</figcaption></figure><p class="finding">Faster wide receivers tended to be selected earlier, but the weak relationship suggests that sprint speed alone is not sufficient to explain draft position.</p></section><section><div class="eyebrow">04 / Design & limitations</div><h2>Turning analysis into a data story</h2><p>I used consistent colors, finding-driven titles, interactive position filters and refined tooltips to help readers explore the results. I adjusted chart axes and reduced unnecessary labels to improve readability.</p><p>Some players had missing sprint times or were not drafted. The analysis is observational and does not establish causation. Future work could incorporate other combine tests and compare results with NFL career performance.</p></section><section><h2>Project materials</h2><p>The original dashboard images are shown above. An interactive Tableau link can be added after publication.</p><a class="button" href="../index.html#projects">Explore more projects</a></section></main><footer>© 2026 Griffin Hoch</footer>
+<!-- Dashboard Image Lightbox -->
+<style>
+    a:has(img[src*="nfl-overview"]),
+    a:has(img[src*="nfl-analysis"]),
+    img[src*="nfl-overview"],
+    img[src*="nfl-analysis"] {
+        cursor: zoom-in;
+    }
+
+    #image-lightbox {
+        border: none;
+        padding: 60px 24px 24px;
+        background: rgba(8, 18, 32, 0.96);
+        width: 100%;
+        height: 100%;
+        max-width: none;
+        max-height: none;
+        box-sizing: border-box;
+        margin: 0;
+    }
+
+    #image-lightbox[open] {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    #image-lightbox img {
+        max-width: 96%;
+        max-height: 88vh;
+        object-fit: contain;
+        border-radius: 6px;
+    }
+
+    #lightbox-close {
+        position: absolute;
+        top: 15px;
+        left: 20px;
+        width: 42px;
+        height: 42px;
+        border: 1px solid rgba(255,255,255,0.4);
+        border-radius: 50%;
+        background: rgba(255,255,255,0.12);
+        color: white;
+        font-size: 28px;
+        cursor: pointer;
+    }
+
+    #lightbox-close:hover {
+        background: rgba(255,255,255,0.25);
+    }
+</style>
+
+<dialog id="image-lightbox" aria-label="Enlarged dashboard">
+    <button id="lightbox-close" aria-label="Close image" autofocus>&times;</button>
+    <img id="lightbox-image" src="" alt="">
+</dialog>
+
+<script>
+    const lightbox = document.getElementById("image-lightbox");
+    const lightboxImage = document.getElementById("lightbox-image");
+    let previousOverflow = "";
+
+    document.querySelectorAll(
+        'img[src*="nfl-overview"], img[src*="nfl-analysis"]'
+    ).forEach(image => {
+        const trigger = image.closest("a") || image;
+
+        if (!image.closest("a")) {
+            trigger.tabIndex = 0;
+            trigger.setAttribute("role", "button");
+            trigger.setAttribute("aria-label", "Enlarge dashboard image");
+        }
+
+        function openImage(event) {
+            event.preventDefault();
+            event.stopPropagation();
+
+            lightboxImage.src = image.src;
+            lightboxImage.alt = image.alt || "NFL dashboard";
+            previousOverflow = document.body.style.overflow;
+            document.body.style.overflow = "hidden";
+            lightbox.showModal();
+        }
+
+        trigger.addEventListener("click", openImage);
+
+        trigger.addEventListener("keydown", event => {
+            if (event.key === "Enter" || event.key === " ") {
+                openImage(event);
+            }
+        });
+    });
+
+    document.getElementById("lightbox-close")
+        .addEventListener("click", () => lightbox.close());
+
+    lightbox.addEventListener("click", event => {
+        if (event.target === lightbox) lightbox.close();
+    });
+
+    lightbox.addEventListener("close", () => {
+        document.body.style.overflow = previousOverflow;
+    });
+</script>
+
+</body></html>
